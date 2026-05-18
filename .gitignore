@@ -1,0 +1,44 @@
+# Local-only content that never reaches the public repo. Use this for real
+# client configs (e.g. _private/client-configs/your-real-client.yaml) and
+# their associated source data + audit snapshots. The skill is structured
+# so a recipient can run the bundled "acme" example out-of-box; your own
+# client work lives here and stays here.
+_private/
+
+# Runtime working directory — analysis.json, commentary.json, charts/, the
+# rendered .pptx files, snapshot folders for actual client runs. Anything
+# the skill writes during a real run.
+out/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.venv/
+venv/
+env/
+ENV/
+
+# Test / cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# PowerPoint / Office lockfiles (created when a deck is open in the app)
+~$*.pptx
+~$*.docx
+~$*.xlsx
+
+# Direnv / local secrets
+.envrc
+.env
+.env.local

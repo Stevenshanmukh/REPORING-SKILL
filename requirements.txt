@@ -1,0 +1,11 @@
+# Runtime dependencies for the forest-digital-reporting skill.
+# Tested on Python 3.11. Newer versions of any of these should also work.
+
+pandas>=2.0
+matplotlib>=3.7
+python-pptx>=0.6.21
+PyYAML>=6.0
+Pillow>=10.0
+
+# Dev / testing — needed to run `pytest -q` against the bundled integration suite.
+pytest>=7.4

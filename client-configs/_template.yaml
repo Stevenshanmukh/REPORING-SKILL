@@ -1,0 +1,115 @@
+# Per-client config template. Copy to {client_short_name}.yaml and fill in.
+# Required fields are marked. Optional fields can be omitted entirely.
+
+# Schema version of this config file. The skill auto-migrates older configs
+# to its current schema (with a warning) so legacy client YAMLs keep working
+# across releases. Don't change unless you know the schema has shifted.
+schema_version: 1
+
+client_name: ""                       # REQUIRED. Full display name, e.g. "Acme Industries"
+client_short_name: ""                 # REQUIRED. Lowercase one-word, used for filenames + CLI args
+client_website: ""                    # Optional
+
+# Small top-left section label printed on every content slide.
+# Examples: "Paid Search Review", "Performance Review", "Paid Media Review".
+section_label: "Paid Media Review"
+
+# --- KPI ---
+# Optional. If omitted, the skill infers from the data (conversion_value column
+# present -> ROAS) or defaults to CPA. Valid options come from kpi.KPI_REGISTRY:
+#   CPA  — cost per acquisition (lead-gen, generic)
+#   CPL  — cost per lead (same math as CPA, lead-gen naming)
+#   CPM  — cost per 1,000 impressions (awareness)
+#   ROAS — return on ad spend (ecommerce)
+#   ROI  — (revenue - spend) / spend, percent (if conversion_value is profit)
+primary_kpi: "CPA"
+conversion_label: "Conversions"       # Header text for the conversions column ("Leads", "Purchases", ...)
+
+# Currency — ISO 4217. Drives every monetary display in the deck (axis
+# formatters, table cells, summaries). Default USD. Adding a new currency
+# means adding its symbol to scripts/lib/currency.py — unknown codes
+# render with a code prefix ("BRL 1,200.00") rather than failing.
+currency: "USD"
+
+# --- Campaign naming conventions used to classify branded vs non-branded ---
+# OPTIONAL. Only set for clients that distinguish branded vs non-branded
+# campaigns via a naming convention (typical paid-search funnel pattern).
+# When omitted:
+#   - the search_terms slide renders as a single flat "Top Search Terms" list
+#     instead of the branded/non-branded split
+#   - the nonbrand_campaign_perf slide is suppressed entirely
+# Ecommerce / awareness / programmatic clients usually omit these.
+#
+# Accepts either a single string (substring match) or a list of strings (any
+# match) — useful when naming differs across platforms (e.g. Google "_BS_",
+# Bing "brand_", Meta "brand-"):
+#   brand_marker: "_BS_"
+#   brand_marker: ["_BS_", "brand_", "brand-"]
+brand_marker: "_B_"                   # e.g. "_BS_" if your brand campaigns end with that — leave unset if N/A
+nonbrand_marker: "_NB_"               # e.g. "_NBS_" for non-brand campaigns — leave unset if N/A
+
+# --- Geography ---
+# `country` is used as a row filter when the geo_performance CSV carries a
+# `country` column (multi-country clients narrow to their primary country
+# before ranking regions). For single-country clients whose geo export
+# already omits the country column, this field is informational only.
+country: "United States"              # REQUIRED in config; applied only when geo data has a country column
+geo_granularity: "region"             # REQUIRED. "country" | "region" | "city"
+
+# --- Reporting cadence ---
+report_period: "weekly"               # "weekly" (Mon-Sun) or "monthly" (calendar month). CLI --period overrides.
+# Timezone is informational today — the skill operates on day-granularity dates
+# (every CSV `date` column is coerced to a Python date), so Mon-Sun and
+# calendar-month bucketing are already timezone-stable. Set this to the
+# client's reporting timezone for human reference + audit metadata.
+timezone: "America/New_York"
+
+# --- Platform hints (optional, documentation only) ---
+# These flags do NOT gate slide inclusion. The skill includes a slide whenever
+# the corresponding CSV / sheet tab has rows. Use `force_skip` / `force_include`
+# below to override the data-driven default.
+# Listed here so onboarding notes capture what the client runs.
+has_google_ads: true
+has_bing: false
+has_ga4: true
+has_search_console: false
+has_meta: false
+
+# --- Slide-level overrides ---
+# force_skip: drop these slides even if their data is present.
+# force_include: run these slides even if their data is missing (the builder
+#                still decides whether it can produce output).
+# Slide ids are listed in scripts/lib/slide_registry.py.
+force_skip: []
+force_include: []
+
+# --- Table column overrides (optional) ---
+# Defaults work for most paid-media accounts. Override per client when a
+# vertical needs different labels (ecommerce: transactions/revenue/roas;
+# B2B: leads/cpl). Column ids come from scripts/lib/columns.py; the special
+# id "kpi" resolves to whichever column matches primary_kpi.
+# Examples:
+#   pop_table_columns: [period, spend, clicks, conversions, kpi]
+#   pop_table_columns: [period, spend, clicks, transactions, revenue, kpi]
+#   campaign_columns:  [campaign, spend, clicks, leads, cpl]
+# Omit a key entirely to use the default for that table.
+
+# --- Conversion definition (documentation only — for now we read the ad-platforms' conversions column) ---
+conversion_definition: ""
+
+# --- Source mapping (used when --source is a Google Sheet URL) ---
+sheet_tabs:
+  daily_performance: "daily_performance"
+  campaign_performance: "campaign_performance"
+  search_terms: "search_terms"
+  geo_performance: "geo_performance"
+  ga4_summary: "ga4_summary"
+  search_console: "search_console"
+
+# --- Per-client brand overrides — leave {} to inherit agency defaults. ---
+# Example for a future white-label scenario:
+# brand_overrides:
+#   primary_color: "#003366"
+#   accent_color: "#FF9900"
+#   logo_path: "templates/acme_logo.png"
+brand_overrides: {}

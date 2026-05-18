@@ -1,0 +1,57 @@
+# Example client config — a fictional "Acme Outdoor" account.
+# Use this as a working demo (paired with reference-materials/example-data/)
+# and as a template when onboarding your first real client.
+
+schema_version: 1
+
+client_name: "Acme Outdoor"
+client_short_name: "acme"
+client_website: "acme-outdoor.example"
+
+section_label: "Paid Search Review"
+
+# --- KPI ---
+primary_kpi: "CPA"
+conversion_label: "Leads"
+currency: "USD"
+
+# --- Campaign naming conventions ---
+# Acme splits campaigns by brand vs non-brand naming. Strip these if your
+# client doesn't (ecom/awareness/programmatic patterns) — the skill renders
+# a single flat search-terms table when both markers are absent.
+brand_marker: "_BS_"
+nonbrand_marker: "_NBS_"
+
+# --- Geography ---
+country: "United States"
+geo_granularity: "region"
+
+# --- Reporting cadence ---
+report_period: "weekly"
+timezone: "America/New_York"
+
+# --- Platform hints (documentation only; data presence drives inclusion) ---
+has_google_ads: true
+has_bing: true
+has_ga4: true
+has_search_console: true
+has_meta: false
+
+# --- Slide overrides — empty for the standard 9-slide deck ---
+force_skip: []
+force_include: []
+
+# --- Source mapping (only used when --source is a Google Sheet URL) ---
+sheet_tabs:
+  daily_performance: "daily_performance"
+  campaign_performance: "campaign_performance"
+  search_terms: "search_terms"
+  geo_performance: "geo_performance"
+  ga4_summary: "ga4_summary"
+  search_console: "search_console"
+
+# --- Per-client brand overrides ---
+# Acme uses the default brand. To white-label for a real client, drop
+# logo/hero into templates/clients/ and set the relative paths here.
+# See references/brand-onboarding.md for the full convention.
+brand_overrides: {}

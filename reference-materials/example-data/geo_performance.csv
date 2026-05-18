@@ -1,0 +1,174 @@
+date,datasource,campaign,country,region,clicks,spend,impressions,conversions,conversion_value
+2026-04-14,google_ads,Acme_NBS_Outdoor_Equipment,United States,California,146,676.54,4065,0,0
+2026-04-14,google_ads,Acme_NBS_Outdoor_Equipment,United States,Florida,69,231.36,2193,1,0
+2026-04-14,google_ads,Acme_NBS_Outdoor_Equipment,United States,Illinois,77,340.19,2400,0,0
+2026-04-14,bing,Acme_NBS_Outdoor_Equipment,United States,California,144,377.08,3792,1,0
+2026-04-14,bing,Acme_NBS_Outdoor_Equipment,United States,Texas,88,169.8,2706,1,0
+2026-04-14,bing,Acme_NBS_Outdoor_Equipment,United States,Illinois,61,166.02,1876,0,0
+2026-04-15,google_ads,Acme_NBS_Outdoor_Equipment,United States,Texas,110,457.31,3366,0,0
+2026-04-15,google_ads,Acme_NBS_Outdoor_Equipment,United States,Florida,72,303.71,1809,1,0
+2026-04-15,google_ads,Acme_NBS_Outdoor_Equipment,United States,Washington,40,189.7,989,0,0
+2026-04-15,bing,Acme_NBS_Outdoor_Equipment,United States,Texas,97,223.39,2493,1,0
+2026-04-16,google_ads,Acme_NBS_Outdoor_Equipment,United States,New York,81,245.0,2648,0,0
+2026-04-16,google_ads,Acme_NBS_Outdoor_Equipment,United States,Florida,74,366.49,2291,0,0
+2026-04-16,google_ads,Acme_NBS_Outdoor_Equipment,United States,Washington,34,112.72,945,0,0
+2026-04-16,bing,Acme_NBS_Outdoor_Equipment,United States,California,160,286.61,5675,0,0
+2026-04-16,bing,Acme_NBS_Outdoor_Equipment,United States,Texas,123,246.1,3518,0,0
+2026-04-16,bing,Acme_NBS_Outdoor_Equipment,United States,Illinois,77,201.6,2057,1,0
+2026-04-16,bing,Acme_NBS_Outdoor_Equipment,United States,Ohio,45,100.77,1568,0,0
+2026-04-16,bing,Acme_NBS_Outdoor_Equipment,United States,Michigan,37,83.38,1179,0,0
+2026-04-16,bing,Acme_NBS_Outdoor_Equipment,United States,Oregon,18,41.84,501,0,0
+2026-04-17,google_ads,Acme_NBS_Outdoor_Equipment,United States,Texas,101,485.4,2689,0,0
+2026-04-17,google_ads,Acme_NBS_Outdoor_Equipment,United States,Pennsylvania,59,183.34,1802,0,0
+2026-04-17,google_ads,Acme_NBS_Outdoor_Equipment,United States,Massachusetts,8,34.02,265,0,0
+2026-04-18,google_ads,Acme_NBS_Outdoor_Equipment,United States,California,151,588.12,4533,0,0
+2026-04-18,google_ads,Acme_NBS_Outdoor_Equipment,United States,Texas,109,367.38,3677,1,0
+2026-04-18,google_ads,Acme_NBS_Outdoor_Equipment,United States,Florida,68,238.87,2055,0,0
+2026-04-18,google_ads,Acme_NBS_Outdoor_Equipment,United States,Ohio,63,296.27,1711,0,0
+2026-04-18,google_ads,Acme_NBS_Outdoor_Equipment,United States,North Carolina,35,144.91,1197,0,0
+2026-04-18,bing,Acme_NBS_Outdoor_Equipment,United States,Texas,104,279.53,3491,1,0
+2026-04-18,bing,Acme_NBS_Outdoor_Equipment,United States,Pennsylvania,50,106.47,1216,0,0
+2026-04-18,bing,Acme_NBS_Outdoor_Equipment,United States,Ohio,60,156.37,1910,0,0
+2026-04-18,bing,Acme_NBS_Outdoor_Equipment,United States,Georgia,52,95.59,1696,0,0
+2026-04-18,bing,Acme_NBS_Outdoor_Equipment,United States,Washington,37,65.47,1084,0,0
+2026-04-18,bing,Acme_NBS_Outdoor_Equipment,United States,Arizona,31,64.54,1087,0,0
+2026-04-19,google_ads,Acme_NBS_Outdoor_Equipment,United States,California,133,637.56,3450,0,0
+2026-04-19,google_ads,Acme_NBS_Outdoor_Equipment,United States,Texas,113,410.58,3523,1,0
+2026-04-19,google_ads,Acme_NBS_Outdoor_Equipment,United States,Washington,30,116.21,1067,0,0
+2026-04-19,bing,Acme_NBS_Outdoor_Equipment,United States,California,174,437.9,4989,1,0
+2026-04-19,bing,Acme_NBS_Outdoor_Equipment,United States,Pennsylvania,70,123.4,1885,0,0
+2026-04-20,google_ads,Acme_NBS_Outdoor_Equipment,United States,California,163,712.72,4331,1,0
+2026-04-20,google_ads,Acme_NBS_Outdoor_Equipment,United States,New York,93,425.23,2840,0,0
+2026-04-20,google_ads,Acme_NBS_Outdoor_Equipment,United States,Illinois,70,240.55,1955,1,0
+2026-04-20,google_ads,Acme_NBS_Outdoor_Equipment,United States,North Carolina,35,156.22,993,0,0
+2026-04-20,bing,Acme_NBS_Outdoor_Equipment,United States,California,133,242.72,4690,1,0
+2026-04-20,bing,Acme_NBS_Outdoor_Equipment,United States,New York,88,212.4,2733,0,0
+2026-04-21,google_ads,Acme_NBS_Outdoor_Equipment,United States,Texas,107,441.05,3831,0,0
+2026-04-21,google_ads,Acme_NBS_Outdoor_Equipment,United States,New York,92,410.01,2665,0,0
+2026-04-21,google_ads,Acme_NBS_Outdoor_Equipment,United States,Florida,82,376.05,2855,1,0
+2026-04-21,google_ads,Acme_NBS_Outdoor_Equipment,United States,Illinois,62,227.85,1533,1,0
+2026-04-21,bing,Acme_NBS_Outdoor_Equipment,United States,Pennsylvania,54,119.8,1699,0,0
+2026-04-21,bing,Acme_NBS_Outdoor_Equipment,United States,Michigan,35,81.61,1017,0,0
+2026-04-22,google_ads,Acme_NBS_Outdoor_Equipment,United States,Texas,103,404.75,3595,0,0
+2026-04-22,bing,Acme_NBS_Outdoor_Equipment,United States,Texas,125,315.66,3623,0,0
+2026-04-22,bing,Acme_NBS_Outdoor_Equipment,United States,Florida,81,172.21,2727,1,0
+2026-04-23,google_ads,Acme_NBS_Outdoor_Equipment,United States,Illinois,71,232.94,2041,0,0
+2026-04-23,google_ads,Acme_NBS_Outdoor_Equipment,United States,North Carolina,40,189.64,1339,0,0
+2026-04-23,bing,Acme_NBS_Outdoor_Equipment,United States,California,179,379.79,4590,1,0
+2026-04-23,bing,Acme_NBS_Outdoor_Equipment,United States,New York,88,219.91,2959,0,0
+2026-04-23,bing,Acme_NBS_Outdoor_Equipment,United States,Illinois,65,110.98,1636,0,0
+2026-04-23,bing,Acme_NBS_Outdoor_Equipment,United States,Colorado,35,61.23,1086,0,0
+2026-04-23,bing,Acme_NBS_Outdoor_Equipment,United States,Arizona,24,54.32,665,0,0
+2026-04-24,google_ads,Acme_NBS_Outdoor_Equipment,United States,Florida,75,328.1,2139,0,0
+2026-04-24,google_ads,Acme_NBS_Outdoor_Equipment,United States,Pennsylvania,57,246.87,1418,0,0
+2026-04-24,google_ads,Acme_NBS_Outdoor_Equipment,United States,Georgia,50,175.94,1374,0,0
+2026-04-24,bing,Acme_NBS_Outdoor_Equipment,United States,California,147,359.03,3999,1,0
+2026-04-24,bing,Acme_NBS_Outdoor_Equipment,United States,Texas,105,182.36,3262,1,0
+2026-04-24,bing,Acme_NBS_Outdoor_Equipment,United States,New York,71,175.47,2546,0,0
+2026-04-25,google_ads,Acme_NBS_Outdoor_Equipment,United States,New York,95,307.42,2447,0,0
+2026-04-25,bing,Acme_NBS_Outdoor_Equipment,United States,California,154,405.19,4191,0,0
+2026-04-26,google_ads,Acme_NBS_Outdoor_Equipment,United States,California,173,573.06,4473,0,0
+2026-04-26,google_ads,Acme_NBS_Outdoor_Equipment,United States,Florida,83,362.28,2897,0,0
+2026-04-26,bing,Acme_NBS_Outdoor_Equipment,United States,Texas,91,162.02,2670,0,0
+2026-04-26,bing,Acme_NBS_Outdoor_Equipment,United States,New York,100,201.6,2530,0,0
+2026-04-26,bing,Acme_NBS_Outdoor_Equipment,United States,Illinois,67,121.45,2072,0,0
+2026-04-26,bing,Acme_NBS_Outdoor_Equipment,United States,Ohio,53,116.25,1556,0,0
+2026-04-27,google_ads,Acme_NBS_Outdoor_Equipment,United States,Texas,112,526.88,2912,0,0
+2026-04-27,bing,Acme_NBS_Outdoor_Equipment,United States,California,172,398.04,5094,0,0
+2026-04-27,bing,Acme_NBS_Outdoor_Equipment,United States,New York,84,144.4,2381,0,0
+2026-04-27,bing,Acme_NBS_Outdoor_Equipment,United States,Florida,83,145.82,2289,0,0
+2026-04-27,bing,Acme_NBS_Outdoor_Equipment,United States,North Carolina,36,96.68,1158,0,0
+2026-04-28,google_ads,Acme_NBS_Outdoor_Equipment,United States,New York,97,302.33,2635,0,0
+2026-04-28,google_ads,Acme_NBS_Outdoor_Equipment,United States,Michigan,49,206.09,1303,0,0
+2026-04-28,google_ads,Acme_NBS_Outdoor_Equipment,United States,Arizona,25,102.92,862,0,0
+2026-04-28,bing,Acme_NBS_Outdoor_Equipment,United States,New York,77,127.42,1911,0,0
+2026-04-28,bing,Acme_NBS_Outdoor_Equipment,United States,Ohio,49,115.1,1625,0,0
+2026-04-28,bing,Acme_NBS_Outdoor_Equipment,United States,Georgia,47,104.8,1461,0,0
+2026-04-28,bing,Acme_NBS_Outdoor_Equipment,United States,Colorado,31,76.04,916,0,0
+2026-04-28,bing,Acme_NBS_Outdoor_Equipment,United States,Arizona,26,62.89,841,0,0
+2026-04-29,google_ads,Acme_NBS_Outdoor_Equipment,United States,Florida,65,260.75,1930,1,0
+2026-04-29,google_ads,Acme_NBS_Outdoor_Equipment,United States,Georgia,63,290.81,2251,0,0
+2026-04-29,google_ads,Acme_NBS_Outdoor_Equipment,United States,Massachusetts,9,36.52,289,0,0
+2026-04-29,bing,Acme_NBS_Outdoor_Equipment,United States,Pennsylvania,58,158.58,1782,0,0
+2026-04-29,bing,Acme_NBS_Outdoor_Equipment,United States,Georgia,51,85.81,1552,0,0
+2026-04-29,bing,Acme_NBS_Outdoor_Equipment,United States,Washington,40,74.46,1123,0,0
+2026-04-29,bing,Acme_NBS_Outdoor_Equipment,United States,Colorado,41,105.72,1066,0,0
+2026-04-30,google_ads,Acme_NBS_Outdoor_Equipment,United States,California,163,644.27,5175,0,0
+2026-04-30,google_ads,Acme_NBS_Outdoor_Equipment,United States,Florida,92,352.91,3067,1,0
+2026-04-30,google_ads,Acme_NBS_Outdoor_Equipment,United States,Pennsylvania,71,232.11,1799,0,0
+2026-04-30,bing,Acme_NBS_Outdoor_Equipment,United States,California,180,406.43,5726,0,0
+2026-04-30,bing,Acme_NBS_Outdoor_Equipment,United States,Texas,120,302.41,4284,0,0
+2026-04-30,bing,Acme_NBS_Outdoor_Equipment,United States,Florida,63,114.42,2071,0,0
+2026-04-30,bing,Acme_NBS_Outdoor_Equipment,United States,Illinois,80,183.45,2009,0,0
+2026-04-30,bing,Acme_NBS_Outdoor_Equipment,United States,Michigan,40,77.57,1028,0,0
+2026-05-01,google_ads,Acme_NBS_Outdoor_Equipment,United States,Georgia,46,199.58,1279,0,0
+2026-05-01,bing,Acme_NBS_Outdoor_Equipment,United States,California,161,359.4,4836,1,0
+2026-05-01,bing,Acme_NBS_Outdoor_Equipment,United States,Florida,97,207.7,2345,0,0
+2026-05-01,bing,Acme_NBS_Outdoor_Equipment,United States,Oregon,20,44.8,634,0,0
+2026-05-02,google_ads,Acme_NBS_Outdoor_Equipment,United States,Illinois,87,283.77,2106,0,0
+2026-05-02,google_ads,Acme_NBS_Outdoor_Equipment,United States,North Carolina,38,128.55,1067,0,0
+2026-05-03,google_ads,Acme_NBS_Outdoor_Equipment,United States,Florida,71,330.8,1804,0,0
+2026-05-03,google_ads,Acme_NBS_Outdoor_Equipment,United States,Ohio,59,219.67,1653,0,0
+2026-05-03,bing,Acme_NBS_Outdoor_Equipment,United States,New York,97,245.35,3001,0,0
+2026-05-03,bing,Acme_NBS_Outdoor_Equipment,United States,Georgia,53,138.28,1523,0,0
+2026-05-04,google_ads,Acme_NBS_Outdoor_Equipment,United States,Ohio,44,139.37,1357,0,0
+2026-05-04,bing,Acme_NBS_Outdoor_Equipment,United States,New York,109,199.45,2808,0,0
+2026-05-04,bing,Acme_NBS_Outdoor_Equipment,United States,Florida,92,249.76,3184,0,0
+2026-05-04,bing,Acme_NBS_Outdoor_Equipment,United States,Michigan,39,105.06,1202,0,0
+2026-05-04,bing,Acme_NBS_Outdoor_Equipment,United States,Washington,41,68.01,1410,0,0
+2026-05-05,google_ads,Acme_NBS_Outdoor_Equipment,United States,California,143,630.71,4649,0,0
+2026-05-05,google_ads,Acme_NBS_Outdoor_Equipment,United States,New York,105,347.14,2830,1,0
+2026-05-05,google_ads,Acme_NBS_Outdoor_Equipment,United States,Pennsylvania,76,309.95,2686,0,0
+2026-05-05,bing,Acme_NBS_Outdoor_Equipment,United States,California,171,289.39,5345,1,0
+2026-05-05,bing,Acme_NBS_Outdoor_Equipment,United States,Texas,96,174.29,2340,0,0
+2026-05-06,google_ads,Acme_NBS_Outdoor_Equipment,United States,California,171,834.4,5773,0,0
+2026-05-06,google_ads,Acme_NBS_Outdoor_Equipment,United States,New York,79,253.33,1986,1,0
+2026-05-06,google_ads,Acme_NBS_Outdoor_Equipment,United States,Florida,72,344.59,2468,0,0
+2026-05-06,google_ads,Acme_NBS_Outdoor_Equipment,United States,Illinois,81,400.77,2855,0,0
+2026-05-06,google_ads,Acme_NBS_Outdoor_Equipment,United States,Pennsylvania,76,243.66,2581,0,0
+2026-05-06,bing,Acme_NBS_Outdoor_Equipment,United States,California,154,403.41,4728,0,0
+2026-05-06,bing,Acme_NBS_Outdoor_Equipment,United States,Illinois,71,154.54,1907,0,0
+2026-05-07,google_ads,Acme_NBS_Outdoor_Equipment,United States,Arizona,22,100.39,734,0,0
+2026-05-07,bing,Acme_NBS_Outdoor_Equipment,United States,California,134,329.06,4537,0,0
+2026-05-07,bing,Acme_NBS_Outdoor_Equipment,United States,Texas,94,176.05,3009,0,0
+2026-05-07,bing,Acme_NBS_Outdoor_Equipment,United States,Florida,72,137.9,2313,0,0
+2026-05-08,google_ads,Acme_NBS_Outdoor_Equipment,United States,New York,75,292.11,2096,1,0
+2026-05-08,google_ads,Acme_NBS_Outdoor_Equipment,United States,Florida,88,270.76,2576,0,0
+2026-05-08,bing,Acme_NBS_Outdoor_Equipment,United States,Texas,108,288.27,2668,0,0
+2026-05-08,bing,Acme_NBS_Outdoor_Equipment,United States,Ohio,45,119.6,1180,0,0
+2026-05-08,bing,Acme_NBS_Outdoor_Equipment,United States,Michigan,45,117.39,1575,0,0
+2026-05-08,bing,Acme_NBS_Outdoor_Equipment,United States,Oregon,18,30.4,591,0,0
+2026-05-09,google_ads,Acme_NBS_Outdoor_Equipment,United States,Florida,87,376.92,2360,0,0
+2026-05-09,google_ads,Acme_NBS_Outdoor_Equipment,United States,Illinois,79,267.06,1923,0,0
+2026-05-09,google_ads,Acme_NBS_Outdoor_Equipment,United States,Pennsylvania,68,285.23,1928,0,0
+2026-05-09,google_ads,Acme_NBS_Outdoor_Equipment,United States,Arizona,25,118.22,654,0,0
+2026-05-09,bing,Acme_NBS_Outdoor_Equipment,United States,California,160,374.8,4257,0,0
+2026-05-09,bing,Acme_NBS_Outdoor_Equipment,United States,Texas,119,296.47,4173,1,0
+2026-05-09,bing,Acme_NBS_Outdoor_Equipment,United States,New York,105,224.19,2774,0,0
+2026-05-09,bing,Acme_NBS_Outdoor_Equipment,United States,North Carolina,46,112.19,1433,0,0
+2026-05-10,google_ads,Acme_NBS_Outdoor_Equipment,United States,California,184,809.48,4679,0,0
+2026-05-10,google_ads,Acme_NBS_Outdoor_Equipment,United States,Illinois,65,236.41,2286,0,0
+2026-05-10,bing,Acme_NBS_Outdoor_Equipment,United States,California,181,434.97,5213,0,0
+2026-05-10,bing,Acme_NBS_Outdoor_Equipment,United States,Texas,88,235.28,2897,1,0
+2026-05-10,bing,Acme_NBS_Outdoor_Equipment,United States,New York,108,196.64,3111,0,0
+2026-05-10,bing,Acme_NBS_Outdoor_Equipment,United States,Florida,76,148.46,2243,0,0
+2026-05-10,bing,Acme_NBS_Outdoor_Equipment,United States,Washington,37,98.27,1273,0,0
+2026-05-11,google_ads,Acme_NBS_Outdoor_Equipment,United States,California,184,683.02,4852,0,0
+2026-05-11,google_ads,Acme_NBS_Outdoor_Equipment,United States,New York,94,450.39,3024,0,0
+2026-05-11,bing,Acme_NBS_Outdoor_Equipment,United States,New York,76,126.71,2115,0,0
+2026-05-11,bing,Acme_NBS_Outdoor_Equipment,United States,Massachusetts,7,15.37,225,0,0
+2026-05-12,google_ads,Acme_NBS_Outdoor_Equipment,United States,California,183,818.67,5568,0,0
+2026-05-12,google_ads,Acme_NBS_Outdoor_Equipment,United States,Texas,110,426.15,3653,1,0
+2026-05-12,google_ads,Acme_NBS_Outdoor_Equipment,United States,Florida,85,276.12,2752,1,0
+2026-05-12,google_ads,Acme_NBS_Outdoor_Equipment,United States,Illinois,68,223.64,2205,0,0
+2026-05-12,bing,Acme_NBS_Outdoor_Equipment,United States,Florida,80,137.45,2172,0,0
+2026-05-12,bing,Acme_NBS_Outdoor_Equipment,United States,Illinois,80,211.32,2274,0,0
+2026-05-12,bing,Acme_NBS_Outdoor_Equipment,United States,Ohio,55,141.83,1422,0,0
+2026-05-12,bing,Acme_NBS_Outdoor_Equipment,United States,Michigan,40,90.8,1110,0,0
+2026-05-12,bing,Acme_NBS_Outdoor_Equipment,United States,Washington,38,79.26,1312,0,0
+2026-05-13,google_ads,Acme_NBS_Outdoor_Equipment,United States,California,186,693.06,6367,1,0
+2026-05-13,bing,Acme_NBS_Outdoor_Equipment,United States,Texas,117,292.39,3274,0,0
+2026-05-13,bing,Acme_NBS_Outdoor_Equipment,United States,Illinois,64,173.8,1782,1,0
+2026-05-13,bing,Acme_NBS_Outdoor_Equipment,United States,Michigan,38,72.69,1233,0,0
+2026-05-13,bing,Acme_NBS_Outdoor_Equipment,United States,Washington,38,67.85,1166,0,0
+2026-05-13,bing,Acme_NBS_Outdoor_Equipment,United States,Oregon,14,37.47,380,0,0
