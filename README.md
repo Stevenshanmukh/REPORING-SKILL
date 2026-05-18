@@ -2,7 +2,9 @@
 
 A Claude Skill that turns a paid-media client's data (Google Ads / Bing / GA4 / Search Console exports) into a branded weekly or monthly performance deck (`.pptx`), with charts, tables, and senior-strategist-tone commentary written by Claude. Built for digital marketing agencies that ship recurring client decks.
 
-This is the install-and-first-run guide. For the in-conversation workflow (what Claude does when the skill triggers), see [`SKILL.md`](SKILL.md).
+**👉 First time here? Start with [QUICKSTART.md](QUICKSTART.md) — it walks you from download to first deck in about 10 minutes.**
+
+This README is the reference index. For the in-conversation workflow (what Claude does when the skill triggers), see [`SKILL.md`](SKILL.md).
 
 ## What it produces
 
