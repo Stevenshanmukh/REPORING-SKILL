@@ -28,22 +28,37 @@ Plus a per-run audit snapshot (CSVs + analysis.json + commentary.json + the `.pp
 
 ## Install
 
+### Recommended — two-click install for Claude Desktop users
+
+1. Download **`forest-digital-reporting.skill`** from the [latest GitHub Release](https://github.com/Stevenshanmukh/REPORING-SKILL/releases/latest).
+2. Open Claude Desktop → Settings → Capabilities → Skills → "Add Skill" → upload the file.
+
+Then install the Python dependencies on your machine (the skill's scripts currently run on your local Python — cloud execution is on the roadmap):
+
+```
+pip install pandas matplotlib python-pptx PyYAML Pillow
+```
+
+You can now ask Claude things like *"build this week's deck for Acme"* and the skill will trigger automatically.
+
+### Alternative — clone the repo (developers / contributors)
+
+If you want to modify the skill, run integration tests, or build your own `.skill` package:
+
 1. Clone the repo:
    ```
    git clone https://github.com/Stevenshanmukh/REPORING-SKILL.git
    cd REPORING-SKILL
    ```
-2. Install Python dependencies:
+2. Install dependencies:
    ```
    pip install -r requirements.txt
    ```
-3. Verify the install with the bundled example:
+3. Verify with the bundled example:
    ```
    pytest -q
    ```
-   All 10 integration tests should pass. They run the skill end-to-end against synthetic Acme Outdoor data in `reference-materials/example-data/`.
-
-4. Install into Claude Desktop or Claude Code (skill-creator handles the packaging — see "Distribution" below).
+   All 10 integration tests should pass against synthetic Acme Outdoor data in `reference-materials/example-data/`.
 
 ## First run — the Acme example
 
@@ -105,7 +120,7 @@ The repo ships with placeholder Blue Forest Digital brand defaults (blue palette
 
 ## Distribution
 
-The skill packages into a `.skill` zip file (via the skill-creator's `package_skill.py`) that recipients install into Claude Desktop or Claude Code. See [`SKILL.md`](SKILL.md) for the user-facing workflow once installed.
+Each tagged release attaches a `forest-digital-reporting.skill` zip to the [GitHub Releases page](https://github.com/Stevenshanmukh/REPORING-SKILL/releases) for one-click install into Claude Desktop. To build a `.skill` locally during development, run skill-creator's `package_skill.py` against a clean copy of the repo (use `git archive HEAD | tar -x` into a staging directory first so `_private/` and `out/` aren't bundled).
 
 ## License
 
